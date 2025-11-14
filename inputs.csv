@@ -1,0 +1,23 @@
+Variable_name,Section,Plainspeak Name,central_value,low_sens,high_sens,Reference Units,Sources for the assumed or found data
+HET_annual_savings_gal,Water Savings,HET annual water savings per household,16000,12000,42000,gallons/year,Engineering estimate & Duke Nicholas study (pre-1990 toilets)
+SIC_annual_savings_gal,Water Savings,SIC annual water savings per household,15000,10000,20000,gallons/year,EPA WaterSense smart controller savings
+Outdoor_share_total_use,Water Use,Outdoor share of total household use,0.3,0.25,0.4,fraction,EPA/NC DEQ typical residential outdoor share
+Indoor_toilet_share_indoor,Water Use,Toilet share of indoor water use,0.28,0.25,0.3,fraction,EPA indoor use breakdown
+HET_device_cost,Costs,HET device cost (retail),250,200,300,USD/household,Typical WaterSense HET retail range
+SIC_device_cost,Costs,SIC device cost (retail),175,150,250,USD/household,Typical smart irrigation controller cost range
+HET_rebate_amount,Program Design,HET rebate amount,100,100,150,USD/household,"Utility programs (EWEB, Cary, Castle Rock)"
+SIC_rebate_amount,Program Design,SIC rebate amount,100,75,150,USD/household,Utility programs (EWEB and similar)
+Admin_cost_per_rebate,Program Design,Program admin cost per rebate,25,20,50,USD/rebate,Assumed staff/processing cost 
+Water_value_full_circuit_per_kgallon,Prices,Utility full-circuit value of water,11,8,14,USD/1000 gallons,Based on Cary water+sewer benchmark
+Water_price_Raleigh_wateronly_per_kgallon,Prices,Raleigh water-only revenue value,7,6,9,USD/1000 gallons,From Raleigh Tier 2 water rate
+Irrigation_price_Raleigh_per_kgallon,Prices,Raleigh irrigation rate (water-only),9,7,11,USD/1000 gallons,From Raleigh irrigation rate
+Discount_rate,Finance,Real discount rate,0.04,0.03,0.06,fraction/year,Choose within 3–6% for public projects
+HET_lifetime_years,Technical,HET effective lifetime,20,15,30,years,Typical toilet replacement horizon
+SIC_lifetime_years,Technical,SIC effective lifetime,10,5,15,years,Controller/electronics lifetime
+Adoption_HET_annual,Adoption,HET annual adoption (eligible households),0.02,0.01,0.03,fraction/year,Calibrated to Cary program scale
+Adoption_SIC_annual,Adoption,SIC annual adoption (eligible households),0.01,0.005,0.03,fraction/year,Lower baseline than HET due to higher up-front cost
+Program_horizon_years,Program,Planning horizon for analysis,20,10,30,years,Match roughly to HET lifetime
+Num_eligible_households,Scale,Number of eligible single-family households,100000,50000,150000,households,Assumed for scaling results
+Energy_savings_value_per_kgallon,Externalities,Energy + treatment savings from water saved,0.5,0.25,1,USD/1000 gallons,Rough placeholder; adjust if you find better data
+Rebound_factor_HET,Behavior,Realized/engineering savings factor for HET,0.5,0.3,0.7,fraction,To capture free riders/rebound vs engineering estimate
+Rebound_factor_SIC,Behavior,Realized/engineering savings factor for SIC,0.7,0.5,0.9,fraction,Assumed higher realization than toilets (less free-rider replacement)
